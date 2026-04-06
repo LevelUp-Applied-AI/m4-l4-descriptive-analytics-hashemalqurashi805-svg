@@ -1,0 +1,5 @@
+Column 'course_load': 0 outliers detected.
+Column 'study_hours_weekly': 3 outliers detected.
+Column 'gpa': 10 outliers detected.
+Column 'attendance_pct': 10 outliers detected.
+Column 'commute_minutes': 7 outliers detected.
